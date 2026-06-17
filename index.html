@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nandini Kumari | Data Analyst & MCA Specialist Portfolio</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Nandini Kumari, MCA Data Science student at Chandigarh University, showcasing data analytics, dashboard projects, and diagnostic symptom predictor.">
+    <meta name="keywords" content="Nandini Kumari, Data Analytics, Portfolio, MCA, Chandigarh University, BCA, School of Management Sciences Varanasi, Stomach Cancer Prediction, E-commerce Dashboard">
+    <meta name="author" content="Nandini Kumari">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nandini Kumari | Data Analyst Portfolio">
+    <meta property="og:description" content="Explore the data analytics projects and academic journey of Nandini Kumari, MCA Student.">
+    <meta property="og:image" content="avatar.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Gradient Grids -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" id="logo-link">
+                <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" stroke="url(#logo-grad)" stroke-width="6" fill="none"/>
+                    <path d="M30 70V30L50 50L70 30V70" stroke="url(#logo-grad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M50 50V70" stroke="url(#logo-grad)" stroke-width="8" stroke-linecap="round"/>
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="var(--color-primary)" />
+                            <stop offset="100%" stop-color="var(--color-secondary)" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">Nandini<span class="highlight">.K</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-container">
+        <div class="scroll-progress-bar" id="scroll-progress"></div>
+    </div>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="welcome-tag">Welcome to my Portfolio</span>
+                    <h1 class="hero-title">
+                        Hi, I am <br>
+                        <span class="name-gradient">Nandini Kumari</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I'm a <span id="typing-text" class="highlight"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        Aspiring Data Analyst pursuing my MCA at Chandigarh University. Specialize in structured data analytics, dashboard visualization, SQL querying, and fundamental machine learning concepts.
+                    </p>
+                    <div class="hero-btns">
+                        <a href="#projects" class="btn btn-primary">Explore Projects</a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="avatar-wrapper">
+                        <div class="avatar-ring"></div>
+                        <img src="avatar.png" alt="Nandini Kumari - Data Analyst Illustration" class="avatar-img">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about" aria-label="Scroll Down">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- About & Education Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">My Journey</span>
+                    <h2 class="section-title">Education & Background</h2>
+                    <p class="section-desc">A pathway driven by academic excellence in computer applications with a strong foundation in Data Analytics.</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="timeline-container">
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item reveal" data-delay="100">
+                            <div class="timeline-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                </svg>
+                            </div>
+                            <div class="timeline-content card glass-card active" id="edu-cu">
+                                <span class="timeline-date">2026 - Present</span>
+                                <h3 class="timeline-title">MCA (Data Science Specialization)</h3>
+                                <h4 class="timeline-institution">Chandigarh University</h4>
+                                <p class="timeline-desc">Acquiring advanced training in Data Exploration, Big Data Analytics, Advanced Statistical Methods, and fundamental Machine Learning algorithms.</p>
+                                <div class="timeline-details">
+                                    <span class="detail-badge">ML Basics</span>
+                                    <span class="detail-badge">Big Data</span>
+                                    <span class="detail-badge">Python Analytics</span>
+                                    <span class="detail-badge">Data Visualization</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item reveal" data-delay="300">
+                            <div class="timeline-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                    <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+                                </svg>
+                            </div>
+                            <div class="timeline-content card glass-card" id="edu-sms">
+                                <span class="timeline-date">2023 - 2026</span>
+                                <h3 class="timeline-title">BCA (Bachelor of Computer Applications)</h3>
+                                <h4 class="timeline-institution">School of Management Sciences, Varanasi</h4>
+                                <p class="timeline-desc">Graduated with a strong foundation in computer science principles, database management, software engineering, and object-oriented programming. Led several group projects, including a healthcare analytics predictive model.</p>
+                                <div class="timeline-details">
+                                    <span class="detail-badge">Software Dev</span>
+                                    <span class="detail-badge">Database Design</span>
+                                    <span class="detail-badge">Web Tech</span>
+                                    <span class="detail-badge">C++/Java</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-summary reveal" data-delay="200">
+                        <div class="card glass-card info-card">
+                            <h3>Academic Focus</h3>
+                            <p>My studies focus on bridging computer applications with advanced data analytics. I leverage interactive dashboards, SQL databases, and fundamental machine learning structures to transform raw data into actionable business and healthcare insights.</p>
+                            
+                            <div class="focus-indicators">
+                                <div class="indicator-item">
+                                    <div class="indicator-header">
+                                        <span>Predictive Modeling</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="indicator-track">
+                                        <div class="indicator-fill" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="indicator-item">
+                                    <div class="indicator-header">
+                                        <span>Business Intelligence Dashboards</span>
+                                        <span>85%</span>
+                                    </div>
+                                    <div class="indicator-track">
+                                        <div class="indicator-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="indicator-item">
+                                    <div class="indicator-header">
+                                        <span>Data Analysis & Wrangling</span>
+                                        <span>92%</span>
+                                    </div>
+                                    <div class="indicator-track">
+                                        <div class="indicator-fill" style="width: 92%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Tech Stack</span>
+                    <h2 class="section-title">Professional Skills</h2>
+                    <p class="section-desc">Key technology areas I utilize to build intelligence tools, scrape, organize, and present complex datasets.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Skill Category 1 -->
+                    <div class="skills-category-card card glass-card reveal" data-delay="100">
+                        <div class="skills-icon-wrapper font-primary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                        </div>
+                        <h3>Data Analytics & ML Basics</h3>
+                        <ul class="skills-list">
+                            <li>Python (Pandas, NumPy, Matplotlib)</li>
+                            <li>Exploratory Data Analysis (EDA)</li>
+                            <li>SQL Querying & Data Cleaning</li>
+                            <li>Fundamental Machine Learning Concepts</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 2 -->
+                    <div class="skills-category-card card glass-card reveal" data-delay="200">
+                        <div class="skills-icon-wrapper font-secondary">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                        </div>
+                        <h3>Data Visualization</h3>
+                        <ul class="skills-list">
+                            <li>E-commerce Sales Dashboard Design</li>
+                            <li>Chart.js / SVG Interactivity</li>
+                            <li>Matplotlib & Seaborn</li>
+                            <li>Custom Data Feeds & BI Reporting</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 3 -->
+                    <div class="skills-category-card card glass-card reveal" data-delay="300">
+                        <div class="skills-icon-wrapper font-accent">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Databases & Core Dev</h3>
+                        <ul class="skills-list">
+                            <li>SQL (MySQL, Oracle)</li>
+                            <li>Database Architecture & Normalization</li>
+                            <li>Object-Oriented Coding (Java, C++)</li>
+                            <li>Data Structures & System Architectures</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 4 -->
+                    <div class="skills-category-card card glass-card reveal" data-delay="400">
+                        <div class="skills-icon-wrapper font-info">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Web Technologies</h3>
+                        <ul class="skills-list">
+                            <li>HTML5 & Semantic Markup</li>
+                            <li>Modern Vanilla CSS / Layout Systems</li>
+                            <li>JavaScript (ES6+) / Dynamic DOM</li>
+                            <li>Interactive Web Interfaces & Forms</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Interactive Highlights</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-desc">Experience my solutions directly. Click and interact with the custom dashboard and simulator models below.</p>
+                </div>
+                
+                <div class="projects-container">
+                    
+                    <!-- Project 1: Stomach Cancer Detection -->
+                    <div class="project-block reveal">
+                        <div class="project-info">
+                            <span class="project-tag-badge health">Healthcare & Predictive Analytics</span>
+                            <h3 class="project-title">Stomach Cancer Symptoms Risk Predictor</h3>
+                            <p class="project-description">
+                                Developed during my BCA as a collaborative team project. This tool focuses on analyzing physiological symptoms to evaluate the likelihood of stomach cancer risk, acting as an early alarm system that guides users to seek proper clinical testing.
+                            </p>
+                            <div class="project-highlights">
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Symptom weight vector optimization</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>High predictive sensitivity for early flags</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Educational mockup for symptom awareness</span>
+                                </div>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span>Python</span>
+                                <span>Risk Analysis</span>
+                                <span>Diagnostic Analytics</span>
+                                <span>Interactive UI</span>
+                            </div>
+                            <div class="project-links" style="margin-top: 1.5rem; display: flex; gap: 1rem;">
+                                <a href="https://gastric-care.onrender.com" target="_blank" class="btn btn-primary" style="padding: 0.6rem 1.25rem; font-size: 0.88rem; display: inline-flex; align-items: center; width: fit-content; text-decoration: none;">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 6px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                                    Visit Live Site
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Details Card (Static Explanation) -->
+                        <div class="project-details-card card glass-card">
+                            <div class="widget-header">
+                                <div class="widget-dots"><span></span><span></span><span></span></div>
+                                <span class="widget-title">Project Architecture & Details</span>
+                            </div>
+                            <div class="widget-body">
+                                <h4 style="margin-bottom: 0.75rem; color: var(--color-primary);">System Workflow & Logic</h4>
+                                <p style="font-size: 0.95rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+                                    This diagnostic analytics tool collects physiological symptom checklist inputs (such as abdominal pain severity, vomiting frequency, and weight loss rates) to perform an early screening assessment.
+                                </p>
+                                <ul style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.9rem; color: var(--color-text-secondary); line-height: 1.5;">
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-primary); font-weight: bold; flex-shrink: 0;">01.</span>
+                                        <div>
+                                            <strong>Symptom Score Matrix:</strong> Computes weighted sums based on clinical relevance and risk associations established in healthcare datasets.
+                                        </div>
+                                    </li>
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-primary); font-weight: bold; flex-shrink: 0;">02.</span>
+                                        <div>
+                                            <strong>Risk Threshold Classifier:</strong> Classifies findings into Low, Moderate, or High-risk tiers to determine diagnostic flags.
+                                        </div>
+                                    </li>
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-primary); font-weight: bold; flex-shrink: 0;">03.</span>
+                                        <div>
+                                            <strong>Early Consultation Guide:</strong> Triggers clinical recommendations, guiding users with high risk indices to seek prompt medical advice.
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <hr class="project-divider">
+
+                    <!-- Project 2: E-commerce Customers Sales Dashboard -->
+                    <div class="project-block project-reversed reveal">
+                        <div class="project-info">
+                            <span class="project-tag-badge business">E-Commerce & Data Analytics</span>
+                            <h3 class="project-title">Interactive Customer Sales Dashboard</h3>
+                            <p class="project-description">
+                                Created a comprehensive analytics platform visualizing customer purchase habits, conversion funnels, and revenue metrics. Features responsive filtering and dynamic data models which highlight top categories and seasonal shopping peaks.
+                            </p>
+                            <div class="project-highlights">
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Interactive interactive filtering segments</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Optimized SVG/CSS chart structures</span>
+                                </div>
+                                <div class="highlight-item">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                    <span>Insightful trends on consumer retention rates</span>
+                                </div>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span>JavaScript</span>
+                                <span>SVG Render</span>
+                                <span>CSS Layouts</span>
+                                <span>Sales KPI</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Project Details Card (Static Explanation) -->
+                        <div class="project-details-card card glass-card">
+                            <div class="widget-header">
+                                <div class="widget-dots"><span></span><span></span><span></span></div>
+                                <span class="widget-title">Dashboard Indicators & Metrics</span>
+                            </div>
+                            <div class="widget-body">
+                                <h4 style="margin-bottom: 0.75rem; color: var(--color-secondary);">Operational Metrics & KPI Insights</h4>
+                                <p style="font-size: 0.95rem; color: var(--color-text-secondary); margin-bottom: 1.5rem;">
+                                    This analytics dashboard transforms raw sales data into actionable KPIs, allowing businesses to monitor customer behavior, forecast demand spikes, and optimize inventories.
+                                </p>
+                                <ul style="display: flex; flex-direction: column; gap: 1rem; font-size: 0.9rem; color: var(--color-text-secondary); line-height: 1.5;">
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-secondary); font-weight: bold; flex-shrink: 0;">01.</span>
+                                        <div>
+                                            <strong>Sales Performance Tracking:</strong> Monitored monthly revenue growth (+14.2% trend), averaging $68.50 per order across retail channels.
+                                        </div>
+                                    </li>
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-secondary); font-weight: bold; flex-shrink: 0;">02.</span>
+                                        <div>
+                                            <strong>Top Product Categories:</strong> Highlighted primary business sectors (Electronics leading at 42%, followed by Apparel at 28% and Home/Living at 18%).
+                                        </div>
+                                    </li>
+                                    <li style="display: flex; gap: 0.75rem; align-items: start;">
+                                        <span style="color: var(--color-secondary); font-weight: bold; flex-shrink: 0;">03.</span>
+                                        <div>
+                                            <strong>Customer Retention Segmentation:</strong> Grouped active customer cohorts into Loyal Repeat Buyers (55%), New Cohorts (30%), and Guest Users (15%) to target campaigns.
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-desc">Have a question or interested in collaborating? Leave a message and I'll respond as soon as possible.</p>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info reveal" data-delay="100">
+                        <div class="card glass-card contact-card">
+                            <h3>Contact Information</h3>
+                            <p>Feel free to reach out via email or connect with me on social platforms.</p>
+                            
+                            <div class="contact-channels">
+                                <div class="channel-item">
+                                    <div class="channel-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="channel-details">
+                                        <span class="channel-label">Email Me</span>
+                                        <a href="mailto:nandiniitech@gmail.com" class="channel-link">nandiniitech@gmail.com</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="channel-item">
+                                    <div class="channel-icon">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                            <circle cx="12" cy="10" r="3"></circle>
+                                        </svg>
+                                    </div>
+                                    <div class="channel-details">
+                                        <span class="channel-label">Location</span>
+                                        <span class="channel-value">Chandigarh / Varanasi, India</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="social-links">
+                                <a href="https://github.com" target="_blank" class="social-btn" aria-label="GitHub">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                                    </svg>
+                                </a>
+                                <a href="https://linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                        <rect x="2" y="9" width="4" height="12"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper reveal" data-delay="300">
+                        <form class="card glass-card contact-form" id="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Your Name</label>
+                                    <input type="text" id="name" required placeholder="Nandini Kumari">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Your Email</label>
+                                    <input type="email" id="email" required placeholder="example@email.com">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="Project Collaboration">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" rows="5" required placeholder="Let's build something beautiful together..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading-ring"></span>
+                            </button>
+                            
+                            <div class="form-feedback" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Nandini Kumari. All Rights Reserved.</p>
+            <p class="footer-note">Designed & Engineered with Vanilla Web Technologies.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
